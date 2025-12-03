@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.medpred.controllers.AppointmentsController"
+      styleClass="root" stylesheets="@../styles/main.css"
+      spacing="10" padding="20">
+
+    <Label text="Doctor Appointments" styleClass="title"/>
+    
+    <HBox spacing="10">
+        <Button text="Refresh" onAction="#refresh" styleClass="button-primary"/>
+        <Button text="Back to Dashboard" onAction="#back" styleClass="button"/>
+    </HBox>
+
+    <TableView fx:id="appointmentsTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="patientCol" text="Patient Name" prefWidth="120"/>
+            <TableColumn fx:id="doctorCol" text="Doctor" prefWidth="120"/>
+            <TableColumn fx:id="specializationCol" text="Specialization" prefWidth="150"/>
+            <TableColumn fx:id="dateTimeCol" text="Date & Time" prefWidth="180"/>
+            <TableColumn fx:id="statusCol" text="Status" prefWidth="100"/>
+            <TableColumn fx:id="riskCol" text="Risk" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+</VBox>

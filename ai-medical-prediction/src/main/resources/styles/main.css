@@ -1,0 +1,541 @@
+/* ============================================
+   MEDICAL PREDICTION SYSTEM - MAIN STYLESHEET
+   ============================================ */
+
+/* Root Container with Medical Cross Background */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: normal;
+    -fx-background-color: #f8f9fa;
+    -fx-padding: 10;
+    
+    /* Medical Red Cross Background - Very Faint */
+    -fx-background-image: url('../images/red-cross-logo.png');
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: 350px 350px;
+}
+
+/* Typography */
+.title {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.subtitle {
+    -fx-font-size: 18px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #34495e;
+}
+
+.label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+    -fx-font-weight: 500;
+}
+
+/* Card/Container Styles */
+.card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-padding: 25;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 10, 0, 0, 3);
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 10;
+    -fx-border-width: 1;
+}
+
+.card:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10 20 10 20;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.3), 5, 0, 0, 2);
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.5), 8, 0, 0, 3);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+.button:pressed {
+    -fx-background-color: #21618c;
+    -fx-effect: none;
+}
+
+/* Primary Button (Medical/Success) */
+.button-primary {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(39, 174, 96, 0.4), 5, 0, 0, 2);
+}
+
+.button-primary:hover {
+    -fx-background-color: #229954;
+    -fx-effect: dropshadow(gaussian, rgba(39, 174, 96, 0.6), 8, 0, 0, 3);
+}
+
+/* Danger Button (High Risk) */
+.button-danger {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, rgba(231, 76, 60, 0.4), 5, 0, 0, 2);
+}
+
+.button-danger:hover {
+    -fx-background-color: #c0392b;
+}
+
+/* Secondary Button */
+.button-secondary {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+}
+
+.button-secondary:hover {
+    -fx-background-color: #7f8c8d;
+}
+
+/* Text Fields and Inputs */
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 14px;
+    -fx-text-fill: #2c3e50;
+}
+
+.text-field:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(52, 152, 219, 0.3), 5, 0, 0, 0);
+}
+
+.text-field:error {
+    -fx-border-color: #e74c3c;
+    -fx-border-width: 2;
+}
+
+/* Text Area */
+.text-area {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 10;
+    -fx-font-size: 13px;
+    -fx-font-family: "Courier New", monospace;
+}
+
+.text-area:focused {
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+/* Combo Box / Choice Box */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+
+.combo-box:focused {
+    -fx-border-color: #3498db;
+}
+
+/* Date Picker */
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+}
+
+.date-picker:focused {
+    -fx-border-color: #3498db;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 10;
+}
+
+.table-view .table-cell {
+    -fx-padding: 8;
+    -fx-border-color: #ecf0f1;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #ecf0f1;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+/* Risk Status Labels */
+.risk-high {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-padding: 5 15 5 15;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.risk-low {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-padding: 5 15 5 15;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.risk-medium {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+    -fx-padding: 5 15 5 15;
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+/* Result Display */
+.result-display {
+    -fx-background-color: #ecf0f1;
+    -fx-padding: 15;
+    -fx-background-radius: 8;
+    -fx-border-color: #bdc3c7;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.result-high-risk {
+    -fx-background-color: #fadbd8;
+    -fx-border-color: #e74c3c;
+    -fx-text-fill: #c0392b;
+}
+
+.result-low-risk {
+    -fx-background-color: #d5f4e6;
+    -fx-border-color: #27ae60;
+    -fx-text-fill: #186a3b;
+}
+
+/* Alert/Dialog Customization */
+.dialog-pane {
+    -fx-background-color: white;
+    -fx-padding: 20;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-padding: 15;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane .content {
+    -fx-padding: 20;
+}
+
+/* Medical Form Container */
+.form-container {
+    -fx-background-color: white;
+    -fx-padding: 30;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.1), 15, 0, 0, 5);
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1;
+    -fx-border-radius: 12;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.08), 10, 0, 0, 3);
+    -fx-border-color: #e8e8e8;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+}
+
+.dashboard-card:hover {
+    -fx-background-color: #f8f9fa;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.15), 15, 0, 0, 5);
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Login Screen Specific */
+.login-container {
+    -fx-background-color: white;
+    -fx-padding: 40;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 20, 0, 0, 8);
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+    -fx-border-radius: 15;
+}
+
+/* Header/Navigation Bar */
+.nav-bar {
+    -fx-background-color: #2c3e50;
+    -fx-padding: 15;
+    -fx-spacing: 10;
+}
+
+.nav-bar .label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8 15 8 15;
+    -fx-background-radius: 5;
+}
+
+.nav-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Prescription Display */
+.prescription-box {
+    -fx-background-color: #fffef7;
+    -fx-padding: 20;
+    -fx-border-color: #e74c3c;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-family: "Courier New", monospace;
+    -fx-font-size: 12px;
+}
+
+/* Appointment Card */
+.appointment-card {
+    -fx-background-color: #e8f5e9;
+    -fx-padding: 15;
+    -fx-background-radius: 8;
+    -fx-border-color: #27ae60;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+}
+
+/* Scrollbar Customization */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #bdc3c7;
+    -fx-background-radius: 5;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #95a5a6;
+}
+
+/* Loading Indicator */
+.progress-indicator {
+    -fx-progress-color: #3498db;
+}
+
+/* Tooltip */
+.tooltip {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 5 10 5 10;
+    -fx-background-radius: 5;
+}
+
+/* Separator Line */
+.separator {
+    -fx-background-color: #ecf0f1;
+    -fx-padding: 1;
+}
+
+/* Error Message */
+.error-label {
+    -fx-text-fill: #e74c3c;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Success Message */
+.success-label {
+    -fx-text-fill: #27ae60;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+/* Info Message */
+.info-label {
+    -fx-text-fill: #3498db;
+    -fx-font-size: 12px;
+}
+
+/* Spacing Utilities */
+.spacing-small {
+    -fx-spacing: 5;
+}
+
+.spacing-medium {
+    -fx-spacing: 10;
+}
+
+.spacing-large {
+    -fx-spacing: 20;
+}
+
+/* Padding Utilities */
+.padding-small {
+    -fx-padding: 5;
+}
+
+.padding-medium {
+    -fx-padding: 15;
+}
+
+.padding-large {
+    -fx-padding: 25;
+}
+
+/* Medical Icons (if using Font Awesome or similar) */
+.icon-medical {
+    -fx-font-size: 24px;
+    -fx-fill: #e74c3c;
+}
+
+.icon-success {
+    -fx-font-size: 24px;
+    -fx-fill: #27ae60;
+}
+
+.icon-info {
+    -fx-font-size: 24px;
+    -fx-fill: #3498db;
+}
+
+/* Responsive Text Sizes */
+.text-xs {
+    -fx-font-size: 11px;
+}
+
+.text-sm {
+    -fx-font-size: 13px;
+}
+
+.text-base {
+    -fx-font-size: 16px;
+}
+
+.text-lg {
+    -fx-font-size: 18px;
+}
+
+.text-xl {
+    -fx-font-size: 20px;
+}
+
+.text-2xl {
+    -fx-font-size: 24px;
+}
+
+/* Medical Theme Colors */
+.bg-medical-primary {
+    -fx-background-color: #3498db;
+}
+
+.bg-medical-success {
+    -fx-background-color: #27ae60;
+}
+
+.bg-medical-danger {
+    -fx-background-color: #e74c3c;
+}
+
+.bg-medical-warning {
+    -fx-background-color: #f39c12;
+}
+
+.bg-medical-light {
+    -fx-background-color: #ecf0f1;
+}
+
+.bg-medical-dark {
+    -fx-background-color: #2c3e50;
+}
+
+/* Hover Effects */
+.hoverable {
+    -fx-cursor: hand;
+}
+
+.hoverable:hover {
+    -fx-opacity: 0.9;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* Disabled State */
+.button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.text-field:disabled {
+    -fx-background-color: #ecf0f1;
+    -fx-opacity: 0.7;
+}
+
+/* ============================================
+   END OF STYLESHEET
+   ============================================ */

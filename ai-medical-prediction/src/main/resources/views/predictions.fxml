@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.medpred.controllers.PredictionsController"
+      styleClass="root" stylesheets="@../styles/main.css"
+      spacing="15" style="-fx-padding: 20;">
+
+    <Label text="Prediction History" styleClass="title"/>
+    
+    <HBox spacing="10">
+        <Button text="Refresh" onAction="#refresh" styleClass="button-primary"/>
+        <Button text="Back to Dashboard" onAction="#back" styleClass="button"/>
+    </HBox>
+
+    <TableView fx:id="table" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="nameCol" text="Patient Name" prefWidth="150" minWidth="100"/>
+            <TableColumn fx:id="ageCol" text="Age" prefWidth="70" minWidth="50"/>
+            <TableColumn fx:id="sexCol" text="Sex" prefWidth="70" minWidth="50"/>
+            <TableColumn fx:id="riskCol" text="Risk Level" prefWidth="100" minWidth="80"/>
+            <TableColumn fx:id="dateCol" text="Prediction Date" prefWidth="180" minWidth="120"/>
+            <TableColumn fx:id="appointmentCol" text="Appointment Status" prefWidth="280" minWidth="150"/>
+        </columns>
+    </TableView>
+
+</VBox>

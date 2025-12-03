@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="com.medpred.controllers.LoginController"
+            styleClass="root" stylesheets="@../styles/main.css">
+    
+    <center>
+        <VBox spacing="20" alignment="CENTER" styleClass="login-container" style="-fx-max-width: 400;">
+            <padding><Insets top="50" left="50" right="50" bottom="50"/></padding>
+            
+            <Label text="🏥" style="-fx-font-size: 60px;"/>
+            <Label text="AI Medical Prediction" styleClass="title"/>
+            <Label text="Healthcare Management System" style="-fx-font-size: 14px; -fx-text-fill: #7f8c8d;"/>
+            
+            <VBox spacing="10" style="-fx-padding: 20 0 0 0;">
+                <Label text="Username" styleClass="label"/>
+                <TextField fx:id="usernameField" promptText="Enter username" styleClass="text-field"/>
+                
+                <Label text="Password" styleClass="label"/>
+                <PasswordField fx:id="passwordField" promptText="Enter password" styleClass="text-field"/>
+            </VBox>
+            
+            <Label fx:id="errorLabel" styleClass="error-label"/>
+            
+            <Button text="Login" onAction="#handleLogin" 
+                    styleClass="button-primary" 
+                    prefWidth="300" 
+                    minWidth="300"
+                    style="-fx-padding: 12; -fx-font-size: 16px;"/>
+        </VBox>
+    </center>
+
+</BorderPane>
